@@ -7,7 +7,7 @@ tags: code tech engineering jupyter competition speech
 categories: educational
 giscus_comments: true
 related_posts: false
-featured: true
+featured: false
 author: Cédric M.
 ---
 

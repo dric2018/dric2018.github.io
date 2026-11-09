@@ -6,6 +6,7 @@ description: L'IA qui correspondra à nos réalité
 tags: policy comments skills
 categories: opinions
 featured: true
+giscus_comments: true
 last_updated: 2025-08-14 21:07:00
 author: Cédric M.
 ---

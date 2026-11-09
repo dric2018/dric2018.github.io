@@ -5,10 +5,11 @@ date: 2025-07-16 10:09:00
 description: A commentary about Africa's potential for tech talents
 tags: policy comments skills
 categories: opinions
-# featured: true
-last_updated: 2025-07-19 10:09:00
+giscus_comments: true
+featured: true
+last_updated: 2025-08-14 21:07:00
 author: Cédric M.
----
+------
 
 ### Introduction
 The assertion that `the workforce in the next 30 years will be African` reflects compelling demographic projections. According to the UN DESA (2022), Africa will account for over 40% of the world’s working-age population by 2050. Yet demographics alone do not guarantee prosperity. Without the right systems in place, Africa risks becoming a supplier of low-cost labor to global markets—echoing past patterns of extraction and marginalization.
