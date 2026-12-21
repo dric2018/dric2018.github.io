@@ -31,8 +31,8 @@ latest_posts:
 
 Hello from the other side! I am an AI Specialist and Deep Learning Engineer who loves building neural networks of all kinds...among other things.
 
-<!-- I'm an incoming AI Safety and Security PhD Student of the [Doctoral Polytecnic School](https://edp.inphb.ci/neww/) at the `Felix Houphouët Boigny National Polytechnic Institute` in Yamoussoukro, Côte d'Ivoire. -->
-My most recent work has been in the area of AI policy and Infrastructure, serving as an AI Associate Specialist with the [International Finance Corporation (IFC)](https://www.ifc.org/en/home) on the Country Advisory and Economics (CAE) Unit.
+I'm an incoming AI Safety and Security PhD Student of the [Doctoral Polytecnic School](https://edp.inphb.ci/neww/) at the `Felix Houphouët Boigny National Polytechnic Institute (INPHB)` in Yamoussoukro, Côte d'Ivoire.
+My most recent work has been in the area of AI policy and Infrastructure, serving as an AI Associate Specialist with the [International Finance Corporation (IFC)](https://www.ifc.org/en/home) on the Country Advisory and Economics (CAE) Unit for over 2 years.
 
 I previously served as an Associate Researcher within the AI & Robotics Lab at [Carnegie Mellon University Africa](https://www.africa.engineering.cmu.edu/), which is affiliated with the [College of Engineering](https://engineering.cmu.edu/) at [Carnegie Mellon University](https://www.cmu.edu/). Under the supervision of [Prof. David Vernon](http://vernon.eu/personal.htm), I was engaged in research focused on the practical applications of Natural Language Processing within the field of cognitive robotics.
 
