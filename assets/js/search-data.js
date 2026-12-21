@@ -37,7 +37,18 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/news/";
           },
-        },{id: "post-l-39-intelligence-artificielle-à-l-39-africaine",
+        },{id: "post-between-ambitions-and-realities-navigating-an-uncertain-career-path",
+        
+          title: "Between Ambitions and Realities: Navigating an Uncertain Career Path",
+        
+        description: "Reflections on research, entrepreneurship, meaningful work, and the challenge of finding one&#39;s direction.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/between-ambitions-and-realities/";
+          
+        },
+      },{id: "post-l-39-intelligence-artificielle-à-l-39-africaine",
         
           title: "L&#39;Intelligence Artificielle à l&#39;Africaine",
         
@@ -48,11 +59,11 @@ ninja.data = [{
             window.location.href = "/blog/2025/une-ia-africaine/";
           
         },
-      },{id: "post-ensuring-africa-s-workforce-drives-shared-prosperity",
+      },{id: "post-african-talents",
         
-          title: "Ensuring Africa’s Workforce Drives Shared Prosperity",
+          title: "African Talents",
         
-        description: "A commentary about Africa&#39;s potential for tech talents",
+        description: "",
         section: "Posts",
         handler: () => {
           
